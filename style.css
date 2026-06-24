@@ -1,0 +1,80 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+  text-align: center;
+}
+
+.paris-header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px;
+}
+
+.paris-header nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.paris-header nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.about {
+  padding: 40px 20px;
+  background-color: white;
+}
+
+.attractions {
+  padding: 30px 20px;
+  background-color: #f5f5f5;
+}
+
+.attraction-images {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.attraction-images img {
+  width: 200px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.attractions ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.attractions ul li {
+  display: inline-block;
+  margin: 0 15px;
+  background-color: #e74c3c;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.guide {
+  background-color: #3498db;
+  color: white;
+  padding: 30px 20px;
+}
+
+.paris-footer {
+  background-color: #2c3e50;
+  color: white;
+  padding: 15px;
+  margin-top: 30px;
+}
